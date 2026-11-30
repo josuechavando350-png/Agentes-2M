@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "measuredAt": "2026-11-29T18:41:02.656Z",
+  "measuredAt": "2026-11-30T23:23:32.733Z",
   "commit": "1fcc9b6f4a7715c8df451e9c7e9e338a9e99cb92",
   "runtime": {
     "node": "v24.22.3",
     "platform": "linux",
     "os": "7.0.0-1020-azure",
     "arch": "x64",
-    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
     "availableCpus": 4
   },
   "snapshot": {
     "schema": "SEMAR-ROWS-1",
     "file": "padron-100m.bin.gz",
-    "checkpoint": "7f982382eec5070c585ee1b0bd1c014421b0003d5d6d932332a32904d00cf772",
-    "population": 100034632,
+    "checkpoint": "f7e454f86be37c9e0703d28d20bfb9981525a374e28ca83da658e9ab91579d76",
+    "population": 100035298,
     "founders": 100000000,
-    "tested": 100034631,
+    "tested": 100035297,
     "bytesPerRow": 8,
-    "bodyBytes": 800277056,
-    "headerBytes": 47005,
-    "compressedBytes": 1171022,
-    "sha256Uncompressed": "e42d14390007dc4c9f1141fbdb3f70f6da4736f47998494ae3cf09bc40234b53",
+    "bodyBytes": 800282384,
+    "headerBytes": 49849,
+    "compressedBytes": 1171135,
+    "sha256Uncompressed": "0e9418fc02295307674650175a48435b717e42bb99a599d3c054d003369c6016",
     "threads": 4,
-    "nativeExamAndGzipMs": 2176.779528,
-    "independentVerificationMs": 638.4306319999996,
+    "nativeExamAndGzipMs": 3764.230684,
+    "independentVerificationMs": 764.3321480000004,
     "sectors": [
       {
         "identities": 10003996,
@@ -37,9 +37,9 @@
         "tested": 10003995
       },
       {
-        "identities": 10003330,
+        "identities": 10003996,
         "founders": 10000000,
-        "tested": 10003330
+        "tested": 10003996
       },
       {
         "identities": 10003330,
@@ -79,52 +79,52 @@
     ]
   },
   "service": {
-    "checkpoint": "7f982382eec5070c585ee1b0bd1c014421b0003d5d6d932332a32904d00cf772",
+    "checkpoint": "f7e454f86be37c9e0703d28d20bfb9981525a374e28ca83da658e9ab91579d76",
     "transport": "local stdio JSONL",
     "storage": "SQLite en disco, WAL, synchronous=FULL",
-    "coldStartAndFirstApprovedMs": 495.8042410000003,
+    "coldStartAndFirstApprovedMs": 666.0432060000003,
     "warmups": 12,
     "workloads": [
       {
         "op": "sum",
         "concurrency": 1,
         "samples": 128,
-        "p50Ms": 2.8860420000000886,
-        "p95Ms": 3.704859000000397,
-        "p99Ms": 20.604669000000285,
-        "maxMs": 21.029429000000164,
-        "elapsedMs": 450.1633780000002,
-        "actionsPerSecond": 284.3412108925483
+        "p50Ms": 3.8093279999993683,
+        "p95Ms": 4.595881999999619,
+        "p99Ms": 5.0368680000001405,
+        "maxMs": 6.009140000000116,
+        "elapsedMs": 502.60922500000015,
+        "actionsPerSecond": 254.67101205713038
       },
       {
         "op": "inference",
         "concurrency": 1,
         "samples": 128,
-        "p50Ms": 2.9165469999998095,
-        "p95Ms": 6.294605000000047,
-        "p99Ms": 17.912014999999883,
-        "maxMs": 21.149309000000358,
-        "elapsedMs": 462.574474,
-        "actionsPerSecond": 276.71219921227214
+        "p50Ms": 3.7585220000000845,
+        "p95Ms": 5.4114989999998215,
+        "p99Ms": 6.972091000000546,
+        "maxMs": 7.079320999999254,
+        "elapsedMs": 513.440267,
+        "actionsPerSecond": 249.29871735206154
       },
       {
         "op": "inference",
         "concurrency": 8,
         "samples": 128,
-        "p50Ms": 16.3554009999998,
-        "p95Ms": 35.447400000000016,
-        "p99Ms": 39.39333799999986,
-        "maxMs": 42.08156500000041,
-        "elapsedMs": 470.4645870000004,
-        "actionsPerSecond": 272.0714874975274
+        "p50Ms": 18.692755000000034,
+        "p95Ms": 34.65942199999972,
+        "p99Ms": 43.65725100000054,
+        "maxMs": 46.280846999999994,
+        "elapsedMs": 531.3218729999999,
+        "actionsPerSecond": 240.90858386325087
       }
     ],
     "mission": {
       "status": "IDLE",
-      "localMs": 1.7702319999998508,
+      "localMs": 2.343891999999869,
       "documentsFetchedDuringTiming": 0
     },
     "verifiedNewDeliveries": 397,
-    "replayedTip": "a67047c7612cfe0e50abf55eb480c833d0d7f4220da807f978a20bb468c70f86"
+    "replayedTip": "7357045ee2e4b799dd77b3f7149395b34c270ccd77930f66c04278a233900cb7"
   }
 }
