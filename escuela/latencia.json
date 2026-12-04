@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "measuredAt": "2026-12-03T12:35:23.149Z",
+  "measuredAt": "2026-12-04T19:01:05.189Z",
   "commit": "1fcc9b6f4a7715c8df451e9c7e9e338a9e99cb92",
   "runtime": {
     "node": "v24.22.3",
     "platform": "linux",
-    "os": "7.0.0-1018-aws",
+    "os": "7.0.0-1020-azure",
     "arch": "x64",
-    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
     "availableCpus": 4
   },
   "snapshot": {
     "schema": "SEMAR-ROWS-1",
     "file": "padron-100m.bin.gz",
-    "checkpoint": "9cf14d2c5deafa0fdec4677cc8665f621bed22554098811fbb5af42c2ba0e532",
-    "population": 100036630,
+    "checkpoint": "fb7f5fbe75cc71a17494b401a6a85efa3d62b61b89faa18e93e451039aea1fe5",
+    "population": 100037296,
     "founders": 100000000,
-    "tested": 100036629,
+    "tested": 100037295,
     "bytesPerRow": 8,
-    "bodyBytes": 800293040,
-    "headerBytes": 55919,
-    "compressedBytes": 1171397,
-    "sha256Uncompressed": "bea75efb365a7b0990c1ec1fd3337f647807079124bc0a187002f42b61cac733",
+    "bodyBytes": 800298368,
+    "headerBytes": 58859,
+    "compressedBytes": 1171539,
+    "sha256Uncompressed": "2718bbde887f9ebe59055bff406909fbc0e9dc86232327da4b0ab65c5658c98c",
     "threads": 4,
-    "nativeExamAndGzipMs": 2669.373583,
-    "independentVerificationMs": 721.1938789999999,
+    "nativeExamAndGzipMs": 3060.126023,
+    "independentVerificationMs": 744.7080490000003,
     "sectors": [
       {
         "identities": 10003996,
@@ -52,9 +52,9 @@
         "tested": 10003996
       },
       {
-        "identities": 10003330,
+        "identities": 10003996,
         "founders": 10000000,
-        "tested": 10003330
+        "tested": 10003996
       },
       {
         "identities": 10003330,
@@ -79,52 +79,52 @@
     ]
   },
   "service": {
-    "checkpoint": "9cf14d2c5deafa0fdec4677cc8665f621bed22554098811fbb5af42c2ba0e532",
+    "checkpoint": "fb7f5fbe75cc71a17494b401a6a85efa3d62b61b89faa18e93e451039aea1fe5",
     "transport": "local stdio JSONL",
     "storage": "SQLite en disco, WAL, synchronous=FULL",
-    "coldStartAndFirstApprovedMs": 470.0598119999995,
+    "coldStartAndFirstApprovedMs": 576.0042020000001,
     "warmups": 12,
     "workloads": [
       {
         "op": "sum",
         "concurrency": 1,
         "samples": 128,
-        "p50Ms": 2.9339890000001105,
-        "p95Ms": 3.6134490000004007,
-        "p99Ms": 4.315276000000267,
-        "maxMs": 4.851862999999867,
-        "elapsedMs": 385.08048600000075,
-        "actionsPerSecond": 332.398043145712
+        "p50Ms": 3.5030580000002374,
+        "p95Ms": 4.158672000000479,
+        "p99Ms": 4.984011000000464,
+        "maxMs": 5.524666000000252,
+        "elapsedMs": 461.1299589999999,
+        "actionsPerSecond": 277.57901542024956
       },
       {
         "op": "inference",
         "concurrency": 1,
         "samples": 128,
-        "p50Ms": 3.0083169999998063,
-        "p95Ms": 4.119146000000001,
-        "p99Ms": 7.894912999999178,
-        "maxMs": 8.257786000000124,
-        "elapsedMs": 405.8274650000003,
-        "actionsPerSecond": 315.4049714205516
+        "p50Ms": 3.3620060000002923,
+        "p95Ms": 4.083400000000438,
+        "p99Ms": 6.166739999999663,
+        "maxMs": 7.065550999999687,
+        "elapsedMs": 443.84722799999963,
+        "actionsPerSecond": 288.3875169769002
       },
       {
         "op": "inference",
         "concurrency": 8,
         "samples": 128,
-        "p50Ms": 13.301814000000377,
-        "p95Ms": 24.431931000000077,
-        "p99Ms": 26.88737200000014,
-        "maxMs": 29.60620000000017,
-        "elapsedMs": 383.99618399999963,
-        "actionsPerSecond": 333.33664586625196
+        "p50Ms": 13.723385999999664,
+        "p95Ms": 25.41207200000008,
+        "p99Ms": 26.38730200000009,
+        "maxMs": 27.301798999999846,
+        "elapsedMs": 404.9035750000003,
+        "actionsPerSecond": 316.12464770161614
       }
     ],
     "mission": {
       "status": "IDLE",
-      "localMs": 2.1398380000000543,
+      "localMs": 2.2768710000000283,
       "documentsFetchedDuringTiming": 0
     },
     "verifiedNewDeliveries": 397,
-    "replayedTip": "ac4c68920a9611890cb9028acb4c117227fcc7876aa545cd1e9656cf185dd7d5"
+    "replayedTip": "24f6644b893820e30cc595fe0025a8c77b532135750d7f8cc1b691178d274697"
   }
 }
