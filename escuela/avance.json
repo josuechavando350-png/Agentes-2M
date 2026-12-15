@@ -1,10 +1,10 @@
 {
-  "cycle": 37,
-  "parentTip": "ec54ea84be4f342df911002b0244cd0d8215684fa15145a15439d90d4f8fe532",
+  "cycle": 38,
+  "parentTip": "e8099e9a3a581ef08a65fb9f3b7fa679de48f979dd8014e9ff1d8f06d65241c9",
   "result": {
-    "cycle": 37,
+    "cycle": 38,
     "status": "COMPLETED",
-    "id": "84a567644fd73f1a287e5f50baa94ad911fd9cb87622cf10c29c307571098c2b",
+    "id": "283f57c14ea53dbc40b8f973a5698c7128c360d1a2cec77c8b2e93aa99c0e16b",
     "exam": {
       "training": 12,
       "heldOut": 4,
@@ -12,25 +12,25 @@
       "total": 16,
       "correct": 16,
       "baselineCorrect": 8,
-      "nodes": 7
+      "nodes": 11
     },
-    "first": 100042625,
-    "last": 100043290,
+    "first": 100043291,
+    "last": 100043956,
     "replicas": 666,
     "childValue": "SUPPORTED"
   },
   "status": {
-    "population": 100043290,
+    "population": 100043956,
     "founders": 100000000,
     "foundersPerSector": 10000000,
-    "live": 100043289,
+    "live": 100043955,
     "dead": 1,
-    "treasury": 9998999567100,
-    "spent": 274,
+    "treasury": 9998999560440,
+    "spent": 277,
     "unit": "créditos simulados",
     "cap": 1000000000000,
-    "events": 284,
-    "tip": "e8099e9a3a581ef08a65fb9f3b7fa679de48f979dd8014e9ff1d8f06d65241c9",
+    "events": 287,
+    "tip": "2d4eb333f25865db3e0f39fee884d25f05ce7403d217135928088bfa9d2cdb58",
     "absolute": {
       "name": "Diablo 666",
       "holder": {
@@ -94,11 +94,11 @@
   },
   "audit": {
     "status": "VERIFIED",
-    "deliveries": 124,
-    "blindPromotions": 40,
-    "replicaCertificates": 43290,
-    "registeredReplicas": 43290,
-    "events": 284,
-    "tip": "e8099e9a3a581ef08a65fb9f3b7fa679de48f979dd8014e9ff1d8f06d65241c9"
+    "deliveries": 126,
+    "blindPromotions": 41,
+    "replicaCertificates": 43956,
+    "registeredReplicas": 43956,
+    "events": 287,
+    "tip": "2d4eb333f25865db3e0f39fee884d25f05ce7403d217135928088bfa9d2cdb58"
   }
 }
