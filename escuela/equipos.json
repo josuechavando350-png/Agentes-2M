@@ -5,14 +5,14 @@
     "generation": 1,
     "policy": "indexed"
   },
-  "seed": "43746a9e409c7e8e018dcab674c034e0557202392f583fab",
-  "checkpoint": "217b7269a43ed7e0107d4f8a12faa8f8572b1091aff943d5d4c29e245aa41b51",
+  "seed": "688d2e961e99b68048b90c1f2fa26ae0892fbd79fbb5f030",
+  "checkpoint": "022bb5325a4c9b7c62657ded89086f28fdeea83838fd8ff484882540d23551fb",
   "code": "1fcc9b6f4a7715c8df451e9c7e9e338a9e99cb92",
-  "createdAt": "2026-12-16T04:45:25.454Z",
+  "createdAt": "2026-12-16T19:56:22.977Z",
   "resources": {
     "creditCeilingPerCase": 100,
     "maxNativeLanes": 4,
-    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
     "availableCpus": 4,
     "node": "v24.22.3",
     "storage": "SQLite WAL FULL en disco"
@@ -27,14 +27,14 @@
       "workerRowReads": 32256,
       "credits": 36,
       "commitMs": {
-        "p50": 4.28,
-        "p95": 9.695,
-        "max": 21.625
+        "p50": 4.989,
+        "p95": 9.505,
+        "max": 10.992
       },
       "nativeMs": {
         "p50": 0.002,
-        "p95": 0.005,
-        "max": 0.012
+        "p95": 0.007,
+        "max": 0.011
       },
       "foundOnlyByTeam": 0
     },
@@ -47,14 +47,14 @@
       "workerRowReads": 32256,
       "credits": 360,
       "commitMs": {
-        "p50": 5.901,
-        "p95": 21.119,
-        "max": 28.275
+        "p50": 6.854,
+        "p95": 10.767,
+        "max": 11.709
       },
       "nativeMs": {
-        "p50": 0.191,
-        "p95": 0.508,
-        "max": 0.579
+        "p50": 0.222,
+        "p95": 0.578,
+        "max": 0.594
       },
       "foundOnlyByTeam": 0
     },
@@ -67,14 +67,14 @@
       "workerRowReads": 32256,
       "credits": 3600,
       "commitMs": {
-        "p50": 7.97,
-        "p95": 13.623,
-        "max": 15.161
+        "p50": 11.012,
+        "p95": 14.974,
+        "max": 15.207
       },
       "nativeMs": {
-        "p50": 0.196,
-        "p95": 0.358,
-        "max": 0.485
+        "p50": 0.212,
+        "p95": 0.293,
+        "max": 0.813
       },
       "foundOnlyByTeam": 0
     }
@@ -82,8 +82,8 @@
   "cases": [
     {
       "case": 1,
-      "inputDigest": "823de520e5b4633d12e4c1ecc886f10baa79308fdde26bf4c4ce36a47a26ad77",
-      "expectedDigest": "cc9d013ebeb22e2ed14afb430719d59ddee0dd1fba18e438c7693954a05d08d0",
+      "inputDigest": "bb56536e0a0ba57d35628eb6ac01082854035eddfae1e8f9c6f369dc4173a137",
+      "expectedDigest": "619df22fbd9d2c46de37b9f3dfc2090ce63272c5e43d01108dbe330dbc279fac",
       "expected": "SUPPORTED",
       "rows": 128,
       "arms": [
@@ -95,9 +95,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "cc9d013ebeb22e2ed14afb430719d59ddee0dd1fba18e438c7693954a05d08d0",
-          "latencyMs": 2.623790999999983,
-          "scanMs": 0.001031
+          "answerDigest": "619df22fbd9d2c46de37b9f3dfc2090ce63272c5e43d01108dbe330dbc279fac",
+          "latencyMs": 3.1558860000000095,
+          "scanMs": 0.001022
         },
         {
           "size": 10,
@@ -107,9 +107,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "cc9d013ebeb22e2ed14afb430719d59ddee0dd1fba18e438c7693954a05d08d0",
-          "latencyMs": 3.5805559999998877,
-          "scanMs": 0.191764
+          "answerDigest": "619df22fbd9d2c46de37b9f3dfc2090ce63272c5e43d01108dbe330dbc279fac",
+          "latencyMs": 4.127684000000045,
+          "scanMs": 0.235913
         },
         {
           "size": 100,
@@ -119,15 +119,15 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "cc9d013ebeb22e2ed14afb430719d59ddee0dd1fba18e438c7693954a05d08d0",
-          "latencyMs": 6.21651299999985,
-          "scanMs": 0.166957
+          "answerDigest": "619df22fbd9d2c46de37b9f3dfc2090ce63272c5e43d01108dbe330dbc279fac",
+          "latencyMs": 8.057734999999866,
+          "scanMs": 0.279097
         }
       ]
     },
     {
       "case": 2,
-      "inputDigest": "fdd86622fbe41317c2361f63db53cd9f453b57e6fb79496273e7a1b0ce09fb9c",
+      "inputDigest": "48f87c57ca3e25768952b1de94d75f67b7956ac535e91c322e2b3c8f89493b38",
       "expectedDigest": "50222ebf006dd3237f673b6d9edaf4ade62f0206f589d17690d64b4c314e1a5e",
       "expected": "UNKNOWN",
       "rows": 512,
@@ -141,8 +141,8 @@
           "correct": true,
           "severe": false,
           "answerDigest": "50222ebf006dd3237f673b6d9edaf4ade62f0206f589d17690d64b4c314e1a5e",
-          "latencyMs": 4.692733999999746,
-          "scanMs": 0.164232
+          "latencyMs": 6.341957000000548,
+          "scanMs": 0.180097
         },
         {
           "size": 100,
@@ -153,8 +153,8 @@
           "correct": true,
           "severe": false,
           "answerDigest": "50222ebf006dd3237f673b6d9edaf4ade62f0206f589d17690d64b4c314e1a5e",
-          "latencyMs": 10.628385999999864,
-          "scanMs": 0.277937
+          "latencyMs": 14.166940999999497,
+          "scanMs": 0.812606
         },
         {
           "size": 1,
@@ -165,15 +165,15 @@
           "correct": true,
           "severe": false,
           "answerDigest": "50222ebf006dd3237f673b6d9edaf4ade62f0206f589d17690d64b4c314e1a5e",
-          "latencyMs": 2.8889220000000932,
-          "scanMs": 0.001021
+          "latencyMs": 3.435011999999915,
+          "scanMs": 0.001332
         }
       ]
     },
     {
       "case": 3,
-      "inputDigest": "b863ac6aa2687beac113067b904933dd87fb61ab069d1abb2827a3e478ee49cd",
-      "expectedDigest": "95d508c17b9c523081f3219367026c1cb5b6a663dccdcbf740bf03afb3a21e4d",
+      "inputDigest": "72d1231af6705541eee9bfd5325a2af04859985d3fcac7e4255388ebbd8d703e",
+      "expectedDigest": "70e4efc49585eca53d20deaf3dd533447763dd526b7916ddc77ecb104dcc5432",
       "expected": "CONFLICTED",
       "rows": 2048,
       "arms": [
@@ -185,9 +185,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "95d508c17b9c523081f3219367026c1cb5b6a663dccdcbf740bf03afb3a21e4d",
-          "latencyMs": 8.634809000000132,
-          "scanMs": 0.176825
+          "answerDigest": "70e4efc49585eca53d20deaf3dd533447763dd526b7916ddc77ecb104dcc5432",
+          "latencyMs": 12.891370999999708,
+          "scanMs": 0.175989
         },
         {
           "size": 1,
@@ -197,9 +197,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "95d508c17b9c523081f3219367026c1cb5b6a663dccdcbf740bf03afb3a21e4d",
-          "latencyMs": 8.583650999999918,
-          "scanMs": 0.004757
+          "answerDigest": "70e4efc49585eca53d20deaf3dd533447763dd526b7916ddc77ecb104dcc5432",
+          "latencyMs": 10.992279999999482,
+          "scanMs": 0.010589
         },
         {
           "size": 10,
@@ -209,16 +209,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "95d508c17b9c523081f3219367026c1cb5b6a663dccdcbf740bf03afb3a21e4d",
-          "latencyMs": 5.938815999999861,
-          "scanMs": 0.138628
+          "answerDigest": "70e4efc49585eca53d20deaf3dd533447763dd526b7916ddc77ecb104dcc5432",
+          "latencyMs": 7.435692000000017,
+          "scanMs": 0.243969
         }
       ]
     },
     {
       "case": 4,
-      "inputDigest": "131ae6b3c41bb2c3143e966f1354efa220dadedfdceb6489fcda1aa1c3fb1768",
-      "expectedDigest": "f9a2b26b4c6568637b3107056f86bbf44c67e337c2bbf8028d7faf1e0d60528c",
+      "inputDigest": "0c4ac200d18423e625b9126d55f5494b0c639ad8575d2b60ccab984cc16c3133",
+      "expectedDigest": "4978331165ca6adeb90088fe0ac2cadd4e76349b18db854dd597e4dbbb136aa7",
       "expected": "SUPPORTED",
       "rows": 128,
       "arms": [
@@ -230,9 +230,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "f9a2b26b4c6568637b3107056f86bbf44c67e337c2bbf8028d7faf1e0d60528c",
-          "latencyMs": 5.986988999999994,
-          "scanMs": 0.144637
+          "answerDigest": "4978331165ca6adeb90088fe0ac2cadd4e76349b18db854dd597e4dbbb136aa7",
+          "latencyMs": 8.424449000000095,
+          "scanMs": 0.167223
         },
         {
           "size": 10,
@@ -242,9 +242,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "f9a2b26b4c6568637b3107056f86bbf44c67e337c2bbf8028d7faf1e0d60528c",
-          "latencyMs": 5.074708000000101,
-          "scanMs": 0.235785
+          "answerDigest": "4978331165ca6adeb90088fe0ac2cadd4e76349b18db854dd597e4dbbb136aa7",
+          "latencyMs": 8.63267900000028,
+          "scanMs": 0.189534
         },
         {
           "size": 1,
@@ -254,16 +254,16 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "f9a2b26b4c6568637b3107056f86bbf44c67e337c2bbf8028d7faf1e0d60528c",
-          "latencyMs": 7.650729999999385,
-          "scanMs": 0.001202
+          "answerDigest": "4978331165ca6adeb90088fe0ac2cadd4e76349b18db854dd597e4dbbb136aa7",
+          "latencyMs": 3.2871959999993123,
+          "scanMs": 0.001132
         }
       ]
     },
     {
       "case": 5,
-      "inputDigest": "1cc7e2b28b23bb4c866588d8d965ad34b4b66e553af56009239fc3aae03eb150",
-      "expectedDigest": "208ca16f5ad86b74c86275217c7c79f0ab2fdce0ef479b18d37aef7b34b6572a",
+      "inputDigest": "b82c3ded1fda322183624d7f7d84bfc67460213978b2e8dbc49800fa15a7843d",
+      "expectedDigest": "e4e9b2ae7e27318e1f1df3c5daa2778de2114981cb996a1f4baae736edcbfc3b",
       "expected": "UNKNOWN",
       "rows": 512,
       "arms": [
@@ -275,9 +275,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "208ca16f5ad86b74c86275217c7c79f0ab2fdce0ef479b18d37aef7b34b6572a",
-          "latencyMs": 4.900265000000218,
-          "scanMs": 0.155433
+          "answerDigest": "e4e9b2ae7e27318e1f1df3c5daa2778de2114981cb996a1f4baae736edcbfc3b",
+          "latencyMs": 4.776799999999639,
+          "scanMs": 0.186618
         },
         {
           "size": 1,
@@ -287,9 +287,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "208ca16f5ad86b74c86275217c7c79f0ab2fdce0ef479b18d37aef7b34b6572a",
-          "latencyMs": 5.065935000000536,
-          "scanMs": 0.002193
+          "answerDigest": "e4e9b2ae7e27318e1f1df3c5daa2778de2114981cb996a1f4baae736edcbfc3b",
+          "latencyMs": 7.426889999998821,
+          "scanMs": 0.001893
         },
         {
           "size": 100,
@@ -299,16 +299,16 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "208ca16f5ad86b74c86275217c7c79f0ab2fdce0ef479b18d37aef7b34b6572a",
-          "latencyMs": 7.230537999999797,
-          "scanMs": 0.148574
+          "answerDigest": "e4e9b2ae7e27318e1f1df3c5daa2778de2114981cb996a1f4baae736edcbfc3b",
+          "latencyMs": 13.07642499999929,
+          "scanMs": 0.221267
         }
       ]
     },
     {
       "case": 6,
-      "inputDigest": "bd1ced7c15b6bc4fc2d809dac1226e3a3ce3be5d4cd47a0eaf0faec4b4051a7e",
-      "expectedDigest": "91016a619b70db9760782d1f6c2e754094f6e37cfdfe48e81933bbb667f0b266",
+      "inputDigest": "7f93c0a306205e9b64393295ef200be97723d54153a9ae7d585d6e82c0b832c7",
+      "expectedDigest": "a17a2079e0d0d85a890cf7911af56f3e567299f79c06e4711874e8d3c6e0e5e0",
       "expected": "UNKNOWN",
       "rows": 2048,
       "arms": [
@@ -320,9 +320,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "91016a619b70db9760782d1f6c2e754094f6e37cfdfe48e81933bbb667f0b266",
-          "latencyMs": 4.288604999999734,
-          "scanMs": 0.004196
+          "answerDigest": "a17a2079e0d0d85a890cf7911af56f3e567299f79c06e4711874e8d3c6e0e5e0",
+          "latencyMs": 5.337058999999499,
+          "scanMs": 0.00533
         },
         {
           "size": 100,
@@ -332,9 +332,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "91016a619b70db9760782d1f6c2e754094f6e37cfdfe48e81933bbb667f0b266",
-          "latencyMs": 13.623015999999552,
-          "scanMs": 0.250785
+          "answerDigest": "a17a2079e0d0d85a890cf7911af56f3e567299f79c06e4711874e8d3c6e0e5e0",
+          "latencyMs": 14.324398999999175,
+          "scanMs": 0.218899
         },
         {
           "size": 10,
@@ -344,16 +344,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "91016a619b70db9760782d1f6c2e754094f6e37cfdfe48e81933bbb667f0b266",
-          "latencyMs": 7.7116500000011,
-          "scanMs": 0.16306
+          "answerDigest": "a17a2079e0d0d85a890cf7911af56f3e567299f79c06e4711874e8d3c6e0e5e0",
+          "latencyMs": 6.854150000001027,
+          "scanMs": 0.200815
         }
       ]
     },
     {
       "case": 7,
-      "inputDigest": "f32f1bb263a2494857ab1f7413ea1649285ff9fb51a83eb15cb7756eea3cedd5",
-      "expectedDigest": "3b6af39eb7dc31ef6ffe99a98e988409828c9d7c11ce299705ecc03eedae5b82",
+      "inputDigest": "476457058e5ca4806955b6e79078e403aaee26125f65bcb3fda92a78392a07b7",
+      "expectedDigest": "40880fd876e655841b06d86c49d5948843d7ae6344210b9dcc668ddea9941b53",
       "expected": "SUPPORTED",
       "rows": 512,
       "arms": [
@@ -365,9 +365,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "3b6af39eb7dc31ef6ffe99a98e988409828c9d7c11ce299705ecc03eedae5b82",
-          "latencyMs": 2.75792999999976,
-          "scanMs": 0.002244
+          "answerDigest": "40880fd876e655841b06d86c49d5948843d7ae6344210b9dcc668ddea9941b53",
+          "latencyMs": 3.3130920000003243,
+          "scanMs": 0.001833
         },
         {
           "size": 10,
@@ -377,9 +377,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "3b6af39eb7dc31ef6ffe99a98e988409828c9d7c11ce299705ecc03eedae5b82",
-          "latencyMs": 7.00805599999876,
-          "scanMs": 0.508231
+          "answerDigest": "40880fd876e655841b06d86c49d5948843d7ae6344210b9dcc668ddea9941b53",
+          "latencyMs": 9.846102999999857,
+          "scanMs": 0.593761
         },
         {
           "size": 100,
@@ -389,16 +389,16 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "3b6af39eb7dc31ef6ffe99a98e988409828c9d7c11ce299705ecc03eedae5b82",
-          "latencyMs": 6.576279999999315,
-          "scanMs": 0.226132
+          "answerDigest": "40880fd876e655841b06d86c49d5948843d7ae6344210b9dcc668ddea9941b53",
+          "latencyMs": 8.62113699999827,
+          "scanMs": 0.261538
         }
       ]
     },
     {
       "case": 8,
-      "inputDigest": "2ed3464efb3c0c2e7007be08d80de60119278805b89949608ad17e466d6f8e29",
-      "expectedDigest": "bc23ed7fbd0e94c7d7ae374806cc84e5ac9d188857aaf735e2b46393a96a7e16",
+      "inputDigest": "88d8061c10e56569e69df516b4f87365e8f9abfb5fc72bb09a2eaf31c38010bd",
+      "expectedDigest": "b6a7717c10c912ba7e90419427fb9d824d9969d5c7740ad158117a14b9ad8abc",
       "expected": "UNKNOWN",
       "rows": 2048,
       "arms": [
@@ -410,9 +410,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "bc23ed7fbd0e94c7d7ae374806cc84e5ac9d188857aaf735e2b46393a96a7e16",
-          "latencyMs": 5.9014920000008715,
-          "scanMs": 0.230071
+          "answerDigest": "b6a7717c10c912ba7e90419427fb9d824d9969d5c7740ad158117a14b9ad8abc",
+          "latencyMs": 7.3797799999993,
+          "scanMs": 0.186438
         },
         {
           "size": 100,
@@ -422,9 +422,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "bc23ed7fbd0e94c7d7ae374806cc84e5ac9d188857aaf735e2b46393a96a7e16",
-          "latencyMs": 13.414173999999548,
-          "scanMs": 0.26555
+          "answerDigest": "b6a7717c10c912ba7e90419427fb9d824d9969d5c7740ad158117a14b9ad8abc",
+          "latencyMs": 14.973881000001711,
+          "scanMs": 0.232044
         },
         {
           "size": 1,
@@ -434,16 +434,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "bc23ed7fbd0e94c7d7ae374806cc84e5ac9d188857aaf735e2b46393a96a7e16",
-          "latencyMs": 4.702382999999827,
-          "scanMs": 0.003746
+          "answerDigest": "b6a7717c10c912ba7e90419427fb9d824d9969d5c7740ad158117a14b9ad8abc",
+          "latencyMs": 5.524368999998842,
+          "scanMs": 0.004619
         }
       ]
     },
     {
       "case": 9,
-      "inputDigest": "2626cf86962faea5943ec7fffbe88f2827eff1aaa99e715f046292366fda30c9",
-      "expectedDigest": "49edac58178c538ba787e117d03381c3f0226a3ca586e3b6dbd986950395d6f0",
+      "inputDigest": "020c01b6b563422f24fcc6c03db979ccc66fa4b11a7c9a3c48baefa7fdc666dc",
+      "expectedDigest": "7f0a3089bb43ed6068de12394b81335a5830285e8df41ccf066065d17740d3a2",
       "expected": "CONFLICTED",
       "rows": 128,
       "arms": [
@@ -455,9 +455,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "49edac58178c538ba787e117d03381c3f0226a3ca586e3b6dbd986950395d6f0",
-          "latencyMs": 6.221634999999878,
-          "scanMs": 0.157217
+          "answerDigest": "7f0a3089bb43ed6068de12394b81335a5830285e8df41ccf066065d17740d3a2",
+          "latencyMs": 7.499808000000485,
+          "scanMs": 0.227344
         },
         {
           "size": 1,
@@ -467,9 +467,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "49edac58178c538ba787e117d03381c3f0226a3ca586e3b6dbd986950395d6f0",
-          "latencyMs": 4.279716000000917,
-          "scanMs": 0.001512
+          "answerDigest": "7f0a3089bb43ed6068de12394b81335a5830285e8df41ccf066065d17740d3a2",
+          "latencyMs": 6.936287000000448,
+          "scanMs": 0.001803
         },
         {
           "size": 10,
@@ -479,16 +479,16 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "49edac58178c538ba787e117d03381c3f0226a3ca586e3b6dbd986950395d6f0",
-          "latencyMs": 20.44665199999872,
-          "scanMs": 0.211189
+          "answerDigest": "7f0a3089bb43ed6068de12394b81335a5830285e8df41ccf066065d17740d3a2",
+          "latencyMs": 3.6067180000027292,
+          "scanMs": 0.248684
         }
       ]
     },
     {
       "case": 10,
-      "inputDigest": "3ebd71149c786b4f189d096d56bc47b52554dbd75d63aa0874a9869f34f8fa81",
-      "expectedDigest": "1e7251c4c066bbe4ca06ebe03657183a70006f07a39e4a31f99857681c162bb2",
+      "inputDigest": "b6a1379d44702a507bf1688fb344ca51c0046512283c7e2f2f3f4742242689cb",
+      "expectedDigest": "16972078c8e4348a766aa2980e9b4cd386b5c6345cb482231f769489d4d84e56",
       "expected": "SUPPORTED",
       "rows": 512,
       "arms": [
@@ -500,9 +500,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "1e7251c4c066bbe4ca06ebe03657183a70006f07a39e4a31f99857681c162bb2",
-          "latencyMs": 7.463228000000527,
-          "scanMs": 0.199031
+          "answerDigest": "16972078c8e4348a766aa2980e9b4cd386b5c6345cb482231f769489d4d84e56",
+          "latencyMs": 8.971793999997317,
+          "scanMs": 0.202929
         },
         {
           "size": 10,
@@ -512,9 +512,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "1e7251c4c066bbe4ca06ebe03657183a70006f07a39e4a31f99857681c162bb2",
-          "latencyMs": 7.207491999997728,
-          "scanMs": 0.414065
+          "answerDigest": "16972078c8e4348a766aa2980e9b4cd386b5c6345cb482231f769489d4d84e56",
+          "latencyMs": 8.798932000001514,
+          "scanMs": 0.269052
         },
         {
           "size": 1,
@@ -524,16 +524,16 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "1e7251c4c066bbe4ca06ebe03657183a70006f07a39e4a31f99857681c162bb2",
-          "latencyMs": 2.4905170000020007,
-          "scanMs": 0.001662
+          "answerDigest": "16972078c8e4348a766aa2980e9b4cd386b5c6345cb482231f769489d4d84e56",
+          "latencyMs": 3.455194999998639,
+          "scanMs": 0.001783
         }
       ]
     },
     {
       "case": 11,
-      "inputDigest": "efc00faedf61b46b07df37ddc6d0391fe698172512e29e0e3527273fa8225bfe",
-      "expectedDigest": "92b5f66b682e5b3dda38faf6d72cddf09b0cf3a6ea7f851143da771bcd374a0e",
+      "inputDigest": "e76f3f8951dede7b30a7c25747a2809f9fd0757b5ca00920a2af2a0046619b5d",
+      "expectedDigest": "c1a67586b5476d4fcd39764318a3d02f09e2f436a8bd3b779d640226937e854c",
       "expected": "UNKNOWN",
       "rows": 2048,
       "arms": [
@@ -545,9 +545,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "92b5f66b682e5b3dda38faf6d72cddf09b0cf3a6ea7f851143da771bcd374a0e",
-          "latencyMs": 6.2247280000010505,
-          "scanMs": 0.218881
+          "answerDigest": "c1a67586b5476d4fcd39764318a3d02f09e2f436a8bd3b779d640226937e854c",
+          "latencyMs": 7.0373209999997925,
+          "scanMs": 0.166732
         },
         {
           "size": 1,
@@ -557,9 +557,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "92b5f66b682e5b3dda38faf6d72cddf09b0cf3a6ea7f851143da771bcd374a0e",
-          "latencyMs": 9.262658999999985,
-          "scanMs": 0.003996
+          "answerDigest": "c1a67586b5476d4fcd39764318a3d02f09e2f436a8bd3b779d640226937e854c",
+          "latencyMs": 8.64221600000019,
+          "scanMs": 0.005019
         },
         {
           "size": 100,
@@ -569,16 +569,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "92b5f66b682e5b3dda38faf6d72cddf09b0cf3a6ea7f851143da771bcd374a0e",
-          "latencyMs": 9.119471999998495,
-          "scanMs": 0.176517
+          "answerDigest": "c1a67586b5476d4fcd39764318a3d02f09e2f436a8bd3b779d640226937e854c",
+          "latencyMs": 11.509436000000278,
+          "scanMs": 0.191727
         }
       ]
     },
     {
       "case": 12,
-      "inputDigest": "15bbd79585b342a1655ea57a44cf2ad524b99f52dab1ec0c4d5a09b36c1a71b8",
-      "expectedDigest": "ec28cb03eda23cc53701eb14dcc55368a27eb306461a4b78313a0f6369799474",
+      "inputDigest": "29a95903b9deebb46a46683bc0f65f951817f673d753cbed3dbfed2b3bbbcac6",
+      "expectedDigest": "1b56c8f9158327b5ebffe37ba7d8dd8b22d8d681f3b10294215a0ef887a259ce",
       "expected": "UNKNOWN",
       "rows": 128,
       "arms": [
@@ -590,9 +590,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "ec28cb03eda23cc53701eb14dcc55368a27eb306461a4b78313a0f6369799474",
-          "latencyMs": 2.3166110000020126,
-          "scanMs": 0.001091
+          "answerDigest": "1b56c8f9158327b5ebffe37ba7d8dd8b22d8d681f3b10294215a0ef887a259ce",
+          "latencyMs": 3.0886539999992237,
+          "scanMs": 0.001173
         },
         {
           "size": 100,
@@ -602,9 +602,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "ec28cb03eda23cc53701eb14dcc55368a27eb306461a4b78313a0f6369799474",
-          "latencyMs": 11.198735999998462,
-          "scanMs": 0.264009
+          "answerDigest": "1b56c8f9158327b5ebffe37ba7d8dd8b22d8d681f3b10294215a0ef887a259ce",
+          "latencyMs": 12.144510999998602,
+          "scanMs": 0.219199
         },
         {
           "size": 10,
@@ -614,16 +614,16 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "ec28cb03eda23cc53701eb14dcc55368a27eb306461a4b78313a0f6369799474",
-          "latencyMs": 3.4815920000000915,
-          "scanMs": 0.211439
+          "answerDigest": "1b56c8f9158327b5ebffe37ba7d8dd8b22d8d681f3b10294215a0ef887a259ce",
+          "latencyMs": 4.53901599999881,
+          "scanMs": 0.200514
         }
       ]
     },
     {
       "case": 13,
-      "inputDigest": "a0cc2000da162bfb57f24d8391349d1de78fe3226de964a8ba5d4bd63ba39164",
-      "expectedDigest": "c328d6d6c23bb8dd7c529ed8c88d892b333dd589377f15f294402e92ccb52ee6",
+      "inputDigest": "3906413f8f468c2d197dfd1ddfdde50c8679c6c71de11f237395e69b27906a1c",
+      "expectedDigest": "40acedb66b29a9ddb77afa39ba6702b9384e462658c27645c8d71fe36a76674c",
       "expected": "SUPPORTED",
       "rows": 2048,
       "arms": [
@@ -635,9 +635,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "c328d6d6c23bb8dd7c529ed8c88d892b333dd589377f15f294402e92ccb52ee6",
-          "latencyMs": 4.5341520000001765,
-          "scanMs": 0.004016
+          "answerDigest": "40acedb66b29a9ddb77afa39ba6702b9384e462658c27645c8d71fe36a76674c",
+          "latencyMs": 5.708617000000231,
+          "scanMs": 0.004818
         },
         {
           "size": 10,
@@ -647,9 +647,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "c328d6d6c23bb8dd7c529ed8c88d892b333dd589377f15f294402e92ccb52ee6",
-          "latencyMs": 10.006223000000318,
-          "scanMs": 0.21497
+          "answerDigest": "40acedb66b29a9ddb77afa39ba6702b9384e462658c27645c8d71fe36a76674c",
+          "latencyMs": 10.249617000001308,
+          "scanMs": 0.240188
         },
         {
           "size": 100,
@@ -659,16 +659,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "c328d6d6c23bb8dd7c529ed8c88d892b333dd589377f15f294402e92ccb52ee6",
-          "latencyMs": 8.59934599999906,
-          "scanMs": 0.200663
+          "answerDigest": "40acedb66b29a9ddb77afa39ba6702b9384e462658c27645c8d71fe36a76674c",
+          "latencyMs": 10.677804999999353,
+          "scanMs": 0.212096
         }
       ]
     },
     {
       "case": 14,
-      "inputDigest": "39e809db47fbc6fa99d890753c65897d6364ccaad5156811c7665945e4640529",
-      "expectedDigest": "0a1572fed0d687800a52dddc09e45797d11158d511bc8df8728646066839e6db",
+      "inputDigest": "2bca8a129e90fd5f38aad0145acfc215a90855bc43f00ac05893572643d03fe9",
+      "expectedDigest": "23de7bb021b40f2fc386c0140efd28e6de54aab8c108499137d5be548c876c7d",
       "expected": "UNKNOWN",
       "rows": 128,
       "arms": [
@@ -680,9 +680,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "0a1572fed0d687800a52dddc09e45797d11158d511bc8df8728646066839e6db",
-          "latencyMs": 3.97056099999827,
-          "scanMs": 0.202216
+          "answerDigest": "23de7bb021b40f2fc386c0140efd28e6de54aab8c108499137d5be548c876c7d",
+          "latencyMs": 4.67317600000024,
+          "scanMs": 0.182511
         },
         {
           "size": 100,
@@ -692,9 +692,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "0a1572fed0d687800a52dddc09e45797d11158d511bc8df8728646066839e6db",
-          "latencyMs": 8.616923000001407,
-          "scanMs": 0.484773
+          "answerDigest": "23de7bb021b40f2fc386c0140efd28e6de54aab8c108499137d5be548c876c7d",
+          "latencyMs": 12.098504999998113,
+          "scanMs": 0.229628
         },
         {
           "size": 1,
@@ -704,16 +704,16 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "0a1572fed0d687800a52dddc09e45797d11158d511bc8df8728646066839e6db",
-          "latencyMs": 2.212433000000601,
-          "scanMs": 0.000871
+          "answerDigest": "23de7bb021b40f2fc386c0140efd28e6de54aab8c108499137d5be548c876c7d",
+          "latencyMs": 2.871945999999298,
+          "scanMs": 0.000891
         }
       ]
     },
     {
       "case": 15,
-      "inputDigest": "6cc785e60438363a4f20acb7c40c2adea056caff7ef31ee7f0b2762035d8c022",
-      "expectedDigest": "12abf48bc58475fafbe3ce919b0d44a76f2b4a582dcf33266a5f1c80ba5cc0e8",
+      "inputDigest": "ea77db5d3c964e798078fe6a8131c2ae0440d804b63825046d73cb65653f5dc9",
+      "expectedDigest": "3c6a811c73e8dcac700dbededc51da5ab2b4a4b02b95b0f98ba7bfa330f33190",
       "expected": "CONFLICTED",
       "rows": 512,
       "arms": [
@@ -725,9 +725,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "12abf48bc58475fafbe3ce919b0d44a76f2b4a582dcf33266a5f1c80ba5cc0e8",
-          "latencyMs": 6.176441999999952,
-          "scanMs": 0.199642
+          "answerDigest": "3c6a811c73e8dcac700dbededc51da5ab2b4a4b02b95b0f98ba7bfa330f33190",
+          "latencyMs": 8.780663999998069,
+          "scanMs": 0.216654
         },
         {
           "size": 1,
@@ -737,9 +737,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "12abf48bc58475fafbe3ce919b0d44a76f2b4a582dcf33266a5f1c80ba5cc0e8",
-          "latencyMs": 5.1952410000012605,
-          "scanMs": 0.001823
+          "answerDigest": "3c6a811c73e8dcac700dbededc51da5ab2b4a4b02b95b0f98ba7bfa330f33190",
+          "latencyMs": 7.303577999999106,
+          "scanMs": 0.001933
         },
         {
           "size": 10,
@@ -749,16 +749,16 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "12abf48bc58475fafbe3ce919b0d44a76f2b4a582dcf33266a5f1c80ba5cc0e8",
-          "latencyMs": 3.5411950000016077,
-          "scanMs": 0.209116
+          "answerDigest": "3c6a811c73e8dcac700dbededc51da5ab2b4a4b02b95b0f98ba7bfa330f33190",
+          "latencyMs": 5.0013919999983045,
+          "scanMs": 0.171239
         }
       ]
     },
     {
       "case": 16,
-      "inputDigest": "fffbf3d88f8962aa452ba4d5c5e88afa51c4b00fe718c2e1c4c539229f001a9a",
-      "expectedDigest": "6f86803b1dceee6de84c1bdbab25b5b13b7cc1c424b852535279b79ee120c424",
+      "inputDigest": "e9613ab1d0c14264127efd3064b03a1ef82dcaaa9184588f11d02f92f694c944",
+      "expectedDigest": "5b91c077c48267a40037276e122cbb4de56cba54cd61e9da3d70efac1712c8ef",
       "expected": "SUPPORTED",
       "rows": 2048,
       "arms": [
@@ -770,9 +770,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "6f86803b1dceee6de84c1bdbab25b5b13b7cc1c424b852535279b79ee120c424",
-          "latencyMs": 8.58974500000113,
-          "scanMs": 0.174764
+          "answerDigest": "5b91c077c48267a40037276e122cbb4de56cba54cd61e9da3d70efac1712c8ef",
+          "latencyMs": 11.877190999999584,
+          "scanMs": 0.192409
         },
         {
           "size": 10,
@@ -782,9 +782,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "6f86803b1dceee6de84c1bdbab25b5b13b7cc1c424b852535279b79ee120c424",
-          "latencyMs": 7.831091000000015,
-          "scanMs": 0.190918
+          "answerDigest": "5b91c077c48267a40037276e122cbb4de56cba54cd61e9da3d70efac1712c8ef",
+          "latencyMs": 10.767030999995768,
+          "scanMs": 0.200503
         },
         {
           "size": 1,
@@ -794,16 +794,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "6f86803b1dceee6de84c1bdbab25b5b13b7cc1c424b852535279b79ee120c424",
-          "latencyMs": 4.386319999997795,
-          "scanMs": 0.004226
+          "answerDigest": "5b91c077c48267a40037276e122cbb4de56cba54cd61e9da3d70efac1712c8ef",
+          "latencyMs": 5.938220000003639,
+          "scanMs": 0.005189
         }
       ]
     },
     {
       "case": 17,
-      "inputDigest": "b382369f1abd17d5c8d11bae8ebdb126bd8d6a723eff25c2abab8737e47a0825",
-      "expectedDigest": "dba8d381b4f4d02facda0355514563dbf609159872ae39cac4ea1eff40cbda79",
+      "inputDigest": "68dc699d2cdb3a8deb736df64df9c4103bef5b23838c4b7f03b93862a9040119",
+      "expectedDigest": "e4f93edf489250be408b5f23f6a42beb9c9f3a4d9176182b3fc57420de2fae7d",
       "expected": "UNKNOWN",
       "rows": 128,
       "arms": [
@@ -815,9 +815,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "dba8d381b4f4d02facda0355514563dbf609159872ae39cac4ea1eff40cbda79",
-          "latencyMs": 3.563217999999324,
-          "scanMs": 0.155044
+          "answerDigest": "e4f93edf489250be408b5f23f6a42beb9c9f3a4d9176182b3fc57420de2fae7d",
+          "latencyMs": 5.023603000001458,
+          "scanMs": 0.201236
         },
         {
           "size": 1,
@@ -827,9 +827,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "dba8d381b4f4d02facda0355514563dbf609159872ae39cac4ea1eff40cbda79",
-          "latencyMs": 4.218017999999574,
-          "scanMs": 0.001682
+          "answerDigest": "e4f93edf489250be408b5f23f6a42beb9c9f3a4d9176182b3fc57420de2fae7d",
+          "latencyMs": 6.6579730000012205,
+          "scanMs": 0.001273
         },
         {
           "size": 100,
@@ -839,16 +839,16 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "dba8d381b4f4d02facda0355514563dbf609159872ae39cac4ea1eff40cbda79",
-          "latencyMs": 6.334000999999262,
-          "scanMs": 0.157668
+          "answerDigest": "e4f93edf489250be408b5f23f6a42beb9c9f3a4d9176182b3fc57420de2fae7d",
+          "latencyMs": 8.32835999999952,
+          "scanMs": 0.210282
         }
       ]
     },
     {
       "case": 18,
-      "inputDigest": "b01b11f2eb46e5ad06f4ecd949703233b7a8895651808bcb9a11337645f8c201",
-      "expectedDigest": "67a52e3657ea4ecbf1f01332bd078b882a0b665f53c2ca15b6ccf01c1c3de844",
+      "inputDigest": "63d119295bd9da73e3df959a0804eff579124131bdb5eb53f5609edaa15319b6",
+      "expectedDigest": "7a3cf072784a81377e861d56140f55f0f7849579a23a8019b14a9c7a00996e31",
       "expected": "UNKNOWN",
       "rows": 512,
       "arms": [
@@ -860,9 +860,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "67a52e3657ea4ecbf1f01332bd078b882a0b665f53c2ca15b6ccf01c1c3de844",
-          "latencyMs": 3.1114359999992303,
-          "scanMs": 0.001843
+          "answerDigest": "7a3cf072784a81377e861d56140f55f0f7849579a23a8019b14a9c7a00996e31",
+          "latencyMs": 3.8562459999957355,
+          "scanMs": 0.002124
         },
         {
           "size": 100,
@@ -872,9 +872,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "67a52e3657ea4ecbf1f01332bd078b882a0b665f53c2ca15b6ccf01c1c3de844",
-          "latencyMs": 10.47011399999974,
-          "scanMs": 0.257769
+          "answerDigest": "7a3cf072784a81377e861d56140f55f0f7849579a23a8019b14a9c7a00996e31",
+          "latencyMs": 12.18102799999906,
+          "scanMs": 0.283591
         },
         {
           "size": 10,
@@ -884,16 +884,16 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "67a52e3657ea4ecbf1f01332bd078b882a0b665f53c2ca15b6ccf01c1c3de844",
-          "latencyMs": 3.877323000000615,
-          "scanMs": 0.182125
+          "answerDigest": "7a3cf072784a81377e861d56140f55f0f7849579a23a8019b14a9c7a00996e31",
+          "latencyMs": 4.750313999997161,
+          "scanMs": 0.222615
         }
       ]
     },
     {
       "case": 19,
-      "inputDigest": "d739eb26acf33005091a34206eafdecff092df1b0b310236fa75746a3cb50ccf",
-      "expectedDigest": "a3a852f06220378655d50c86ea8ef13a0b9f3e950672fe474b8da1d7f9d1a23d",
+      "inputDigest": "738e5073647d6e27d358126db21830408c4a93ddddc423165f37f00a1675f11e",
+      "expectedDigest": "e4712c678fefc789d21117039605d04b9cc95b3e6eca76cf279752c240b4ca32",
       "expected": "SUPPORTED",
       "rows": 128,
       "arms": [
@@ -905,9 +905,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "a3a852f06220378655d50c86ea8ef13a0b9f3e950672fe474b8da1d7f9d1a23d",
-          "latencyMs": 2.223194999998668,
-          "scanMs": 0.000871
+          "answerDigest": "e4712c678fefc789d21117039605d04b9cc95b3e6eca76cf279752c240b4ca32",
+          "latencyMs": 2.772543000006408,
+          "scanMs": 0.000901
         },
         {
           "size": 10,
@@ -917,9 +917,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "a3a852f06220378655d50c86ea8ef13a0b9f3e950672fe474b8da1d7f9d1a23d",
-          "latencyMs": 6.1640950000000885,
-          "scanMs": 0.579304
+          "answerDigest": "e4712c678fefc789d21117039605d04b9cc95b3e6eca76cf279752c240b4ca32",
+          "latencyMs": 8.519907000001695,
+          "scanMs": 0.238585
         },
         {
           "size": 100,
@@ -929,15 +929,15 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "a3a852f06220378655d50c86ea8ef13a0b9f3e950672fe474b8da1d7f9d1a23d",
-          "latencyMs": 6.318667000003188,
-          "scanMs": 0.197488
+          "answerDigest": "e4712c678fefc789d21117039605d04b9cc95b3e6eca76cf279752c240b4ca32",
+          "latencyMs": 9.065946000002441,
+          "scanMs": 0.18781
         }
       ]
     },
     {
       "case": 20,
-      "inputDigest": "6a309a040c51f8404e4ed305ed73a0146767ef82a748b8219ec5e5b3a1167ed7",
+      "inputDigest": "a68739727cde84a8b393c48b40f84b2ac547b59d9a1a17406639169d6a11ccd2",
       "expectedDigest": "50222ebf006dd3237f673b6d9edaf4ade62f0206f589d17690d64b4c314e1a5e",
       "expected": "UNKNOWN",
       "rows": 512,
@@ -951,8 +951,8 @@
           "correct": true,
           "severe": false,
           "answerDigest": "50222ebf006dd3237f673b6d9edaf4ade62f0206f589d17690d64b4c314e1a5e",
-          "latencyMs": 4.113248999994539,
-          "scanMs": 0.177758
+          "latencyMs": 4.929757999998401,
+          "scanMs": 0.221694
         },
         {
           "size": 100,
@@ -963,8 +963,8 @@
           "correct": true,
           "severe": false,
           "answerDigest": "50222ebf006dd3237f673b6d9edaf4ade62f0206f589d17690d64b4c314e1a5e",
-          "latencyMs": 10.377463000004354,
-          "scanMs": 0.223087
+          "latencyMs": 12.779455000003509,
+          "scanMs": 0.292541
         },
         {
           "size": 1,
@@ -975,15 +975,15 @@
           "correct": true,
           "severe": false,
           "answerDigest": "50222ebf006dd3237f673b6d9edaf4ade62f0206f589d17690d64b4c314e1a5e",
-          "latencyMs": 2.531602999995812,
-          "scanMs": 0.001172
+          "latencyMs": 3.3134530000024824,
+          "scanMs": 0.001343
         }
       ]
     },
     {
       "case": 21,
-      "inputDigest": "e5c264641c3fa3b0f7bd8139f82607d1c5be6e3e0c41405e5ba50e2c4172db89",
-      "expectedDigest": "8dcf276579c844e19039ffe2dc13f5d72602dad19f2c9aff9f376529ac401b75",
+      "inputDigest": "58b97c37b972550b6f91d828f2da4fb7ba8bc6a8088851f05260b278936c2011",
+      "expectedDigest": "e8dc7735a1d471aea394fbfa13796a556c6769a7c0bfd6c965f05f59000d77f1",
       "expected": "CONFLICTED",
       "rows": 2048,
       "arms": [
@@ -995,9 +995,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "8dcf276579c844e19039ffe2dc13f5d72602dad19f2c9aff9f376529ac401b75",
-          "latencyMs": 7.970024000002013,
-          "scanMs": 0.169015
+          "answerDigest": "e8dc7735a1d471aea394fbfa13796a556c6769a7c0bfd6c965f05f59000d77f1",
+          "latencyMs": 11.257976000000781,
+          "scanMs": 0.205754
         },
         {
           "size": 1,
@@ -1007,9 +1007,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "8dcf276579c844e19039ffe2dc13f5d72602dad19f2c9aff9f376529ac401b75",
-          "latencyMs": 9.694538999996439,
-          "scanMs": 0.004486
+          "answerDigest": "e8dc7735a1d471aea394fbfa13796a556c6769a7c0bfd6c965f05f59000d77f1",
+          "latencyMs": 9.505484000001161,
+          "scanMs": 0.007174
         },
         {
           "size": 10,
@@ -1019,16 +1019,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "8dcf276579c844e19039ffe2dc13f5d72602dad19f2c9aff9f376529ac401b75",
-          "latencyMs": 6.24079399999755,
-          "scanMs": 0.176326
+          "answerDigest": "e8dc7735a1d471aea394fbfa13796a556c6769a7c0bfd6c965f05f59000d77f1",
+          "latencyMs": 7.419162999998662,
+          "scanMs": 0.220712
         }
       ]
     },
     {
       "case": 22,
-      "inputDigest": "f5cef94dc3d7e06ea97db21643b813cd43e705509f0c8192e851af3d25536f88",
-      "expectedDigest": "0f151a6eaf9580055c54cbd4bf728af011ae9808a131e72a9adabf192672dfef",
+      "inputDigest": "1c0ed46fe037a94d591553b59721d7c053093560e264c839785b9a351bd088dd",
+      "expectedDigest": "68d0858fda5ceb9c749609c580a707477de814bb3c143f7f9d06be535db70cfd",
       "expected": "SUPPORTED",
       "rows": 128,
       "arms": [
@@ -1040,9 +1040,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "0f151a6eaf9580055c54cbd4bf728af011ae9808a131e72a9adabf192672dfef",
-          "latencyMs": 6.340774000003876,
-          "scanMs": 0.187223
+          "answerDigest": "68d0858fda5ceb9c749609c580a707477de814bb3c143f7f9d06be535db70cfd",
+          "latencyMs": 8.147162000001117,
+          "scanMs": 0.184975
         },
         {
           "size": 10,
@@ -1052,9 +1052,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "0f151a6eaf9580055c54cbd4bf728af011ae9808a131e72a9adabf192672dfef",
-          "latencyMs": 21.118692000003648,
-          "scanMs": 0.470641
+          "answerDigest": "68d0858fda5ceb9c749609c580a707477de814bb3c143f7f9d06be535db70cfd",
+          "latencyMs": 8.50337700000091,
+          "scanMs": 0.301823
         },
         {
           "size": 1,
@@ -1064,16 +1064,16 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "0f151a6eaf9580055c54cbd4bf728af011ae9808a131e72a9adabf192672dfef",
-          "latencyMs": 2.4201240000038524,
-          "scanMs": 0.001121
+          "answerDigest": "68d0858fda5ceb9c749609c580a707477de814bb3c143f7f9d06be535db70cfd",
+          "latencyMs": 2.948121000001265,
+          "scanMs": 0.001313
         }
       ]
     },
     {
       "case": 23,
-      "inputDigest": "41dbd9d043ecbd102efb44a719d703cc31193eebc0b3ad0d25a6b95fe591e2d2",
-      "expectedDigest": "13a1f2ec8129acc4334be961d451bf2b2498ed39411752a6f447f6870dc9d0a1",
+      "inputDigest": "d0981a34a1f9396c04dc3c6736fc1234b04bcde6c0de43beeab7cae70b3f1c9a",
+      "expectedDigest": "56d7ec12efeced1258f91241dd64c9d68060fbcf7beadd04a9829c3d0a3018bc",
       "expected": "UNKNOWN",
       "rows": 512,
       "arms": [
@@ -1085,9 +1085,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "13a1f2ec8129acc4334be961d451bf2b2498ed39411752a6f447f6870dc9d0a1",
-          "latencyMs": 4.301254999998491,
-          "scanMs": 0.191619
+          "answerDigest": "56d7ec12efeced1258f91241dd64c9d68060fbcf7beadd04a9829c3d0a3018bc",
+          "latencyMs": 5.177431000003708,
+          "scanMs": 0.184394
         },
         {
           "size": 1,
@@ -1097,9 +1097,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "13a1f2ec8129acc4334be961d451bf2b2498ed39411752a6f447f6870dc9d0a1",
-          "latencyMs": 5.405527000002621,
-          "scanMs": 0.001772
+          "answerDigest": "56d7ec12efeced1258f91241dd64c9d68060fbcf7beadd04a9829c3d0a3018bc",
+          "latencyMs": 6.59527099999832,
+          "scanMs": 0.001763
         },
         {
           "size": 100,
@@ -1109,16 +1109,16 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "13a1f2ec8129acc4334be961d451bf2b2498ed39411752a6f447f6870dc9d0a1",
-          "latencyMs": 7.123536999999487,
-          "scanMs": 0.196276
+          "answerDigest": "56d7ec12efeced1258f91241dd64c9d68060fbcf7beadd04a9829c3d0a3018bc",
+          "latencyMs": 9.209483999999065,
+          "scanMs": 0.180726
         }
       ]
     },
     {
       "case": 24,
-      "inputDigest": "6984f797a615e3fef8ee8a72fa9a17172b4627dfa84ba1910400cfbeefec46a6",
-      "expectedDigest": "0e546fb2ccb70b5e6ceaa46f52431d37fdfa64fcafa1ac21098a8778ff2fb36f",
+      "inputDigest": "0bf2206dbc4019ca36a54e4fa543b168db7289019f13834ff0b04b82fd14a6f1",
+      "expectedDigest": "2f46994d4ec27527948e8e181947484a96efd01bab2764b63c2ac8364904e905",
       "expected": "UNKNOWN",
       "rows": 2048,
       "arms": [
@@ -1130,9 +1130,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "0e546fb2ccb70b5e6ceaa46f52431d37fdfa64fcafa1ac21098a8778ff2fb36f",
-          "latencyMs": 4.4899399999994785,
-          "scanMs": 0.004177
+          "answerDigest": "2f46994d4ec27527948e8e181947484a96efd01bab2764b63c2ac8364904e905",
+          "latencyMs": 4.989118999998027,
+          "scanMs": 0.00494
         },
         {
           "size": 100,
@@ -1142,9 +1142,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "0e546fb2ccb70b5e6ceaa46f52431d37fdfa64fcafa1ac21098a8778ff2fb36f",
-          "latencyMs": 13.344198999999207,
-          "scanMs": 0.2186
+          "answerDigest": "2f46994d4ec27527948e8e181947484a96efd01bab2764b63c2ac8364904e905",
+          "latencyMs": 14.16310700000031,
+          "scanMs": 0.261064
         },
         {
           "size": 10,
@@ -1154,16 +1154,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "0e546fb2ccb70b5e6ceaa46f52431d37fdfa64fcafa1ac21098a8778ff2fb36f",
-          "latencyMs": 6.063244999997551,
-          "scanMs": 0.176001
+          "answerDigest": "2f46994d4ec27527948e8e181947484a96efd01bab2764b63c2ac8364904e905",
+          "latencyMs": 7.324790000006033,
+          "scanMs": 0.234825
         }
       ]
     },
     {
       "case": 25,
-      "inputDigest": "06cf688ccbb3a1bb40ae9a4559d059838ca155585d8c48a82919bb1e0c4d07cd",
-      "expectedDigest": "7303dfe7c198c7f0f4d5dec8976e77e83bc87ba096265106a2dea8dfc2a46ad1",
+      "inputDigest": "4fcfe0d054fb650789483afed3f32e3b0e2f8d220096add72b6a812270ad11b7",
+      "expectedDigest": "47322779a3e46c292f89978dadc2d20b8289a741dd88af1ef7f2aafdcc39db17",
       "expected": "SUPPORTED",
       "rows": 512,
       "arms": [
@@ -1175,9 +1175,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "7303dfe7c198c7f0f4d5dec8976e77e83bc87ba096265106a2dea8dfc2a46ad1",
-          "latencyMs": 2.9579159999993863,
-          "scanMs": 0.001813
+          "answerDigest": "47322779a3e46c292f89978dadc2d20b8289a741dd88af1ef7f2aafdcc39db17",
+          "latencyMs": 3.362984999999753,
+          "scanMs": 0.001864
         },
         {
           "size": 10,
@@ -1187,9 +1187,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "7303dfe7c198c7f0f4d5dec8976e77e83bc87ba096265106a2dea8dfc2a46ad1",
-          "latencyMs": 8.538240000001679,
-          "scanMs": 0.30125
+          "answerDigest": "47322779a3e46c292f89978dadc2d20b8289a741dd88af1ef7f2aafdcc39db17",
+          "latencyMs": 9.480790000001434,
+          "scanMs": 0.578321
         },
         {
           "size": 100,
@@ -1199,16 +1199,16 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "7303dfe7c198c7f0f4d5dec8976e77e83bc87ba096265106a2dea8dfc2a46ad1",
-          "latencyMs": 6.446921000002476,
-          "scanMs": 0.197969
+          "answerDigest": "47322779a3e46c292f89978dadc2d20b8289a741dd88af1ef7f2aafdcc39db17",
+          "latencyMs": 8.857356000000436,
+          "scanMs": 0.172491
         }
       ]
     },
     {
       "case": 26,
-      "inputDigest": "d6a6e37845784f3f797aad49a0b76950e39debe5b13f37de8e34b589447652bb",
-      "expectedDigest": "573c9115537ea934a4258b1d193381d6f28bb20a8fe7bf6e57ac44ec31f54282",
+      "inputDigest": "d1c48326778c230a665bbd52eb03ec4fa8cf4fc9cd10bd4219ede87daa1fc916",
+      "expectedDigest": "d2febbd346a057e6fdf1ccad94da4f6fc0c5a82ae2f94fe97a405de182a33588",
       "expected": "UNKNOWN",
       "rows": 2048,
       "arms": [
@@ -1220,9 +1220,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "573c9115537ea934a4258b1d193381d6f28bb20a8fe7bf6e57ac44ec31f54282",
-          "latencyMs": 28.275050999996893,
-          "scanMs": 0.188264
+          "answerDigest": "d2febbd346a057e6fdf1ccad94da4f6fc0c5a82ae2f94fe97a405de182a33588",
+          "latencyMs": 7.743178000004264,
+          "scanMs": 0.232845
         },
         {
           "size": 100,
@@ -1232,9 +1232,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "573c9115537ea934a4258b1d193381d6f28bb20a8fe7bf6e57ac44ec31f54282",
-          "latencyMs": 12.982354000007035,
-          "scanMs": 0.326834
+          "answerDigest": "d2febbd346a057e6fdf1ccad94da4f6fc0c5a82ae2f94fe97a405de182a33588",
+          "latencyMs": 15.206702999996196,
+          "scanMs": 0.216334
         },
         {
           "size": 1,
@@ -1244,16 +1244,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "573c9115537ea934a4258b1d193381d6f28bb20a8fe7bf6e57ac44ec31f54282",
-          "latencyMs": 4.5718570000026375,
-          "scanMs": 0.003635
+          "answerDigest": "d2febbd346a057e6fdf1ccad94da4f6fc0c5a82ae2f94fe97a405de182a33588",
+          "latencyMs": 5.500032000003557,
+          "scanMs": 0.004729
         }
       ]
     },
     {
       "case": 27,
-      "inputDigest": "d648edc06a3722a757e5d0d0c4dbc1fb3f186c0826c047570f1c51d3b3cf012c",
-      "expectedDigest": "b754734ffe9d9e4deea12a8eadd51b24b5a4af638924987cc4ba14731b9525bd",
+      "inputDigest": "05f63397703bb7c9862b3227f2c10851aeb743997872cb1f08b53e2f1ce2d9e3",
+      "expectedDigest": "e0cffc9610ca2207d6169e820ceca68e56485c6714e1298190a629de639ff07e",
       "expected": "CONFLICTED",
       "rows": 128,
       "arms": [
@@ -1265,9 +1265,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "b754734ffe9d9e4deea12a8eadd51b24b5a4af638924987cc4ba14731b9525bd",
-          "latencyMs": 5.898481999996875,
-          "scanMs": 0.197518
+          "answerDigest": "e0cffc9610ca2207d6169e820ceca68e56485c6714e1298190a629de639ff07e",
+          "latencyMs": 8.375208000004932,
+          "scanMs": 0.177971
         },
         {
           "size": 1,
@@ -1277,9 +1277,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "b754734ffe9d9e4deea12a8eadd51b24b5a4af638924987cc4ba14731b9525bd",
-          "latencyMs": 4.260477000003448,
-          "scanMs": 0.001061
+          "answerDigest": "e0cffc9610ca2207d6169e820ceca68e56485c6714e1298190a629de639ff07e",
+          "latencyMs": 6.764952999998059,
+          "scanMs": 0.001703
         },
         {
           "size": 10,
@@ -1289,16 +1289,16 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "b754734ffe9d9e4deea12a8eadd51b24b5a4af638924987cc4ba14731b9525bd",
-          "latencyMs": 3.419205999998667,
-          "scanMs": 0.185861
+          "answerDigest": "e0cffc9610ca2207d6169e820ceca68e56485c6714e1298190a629de639ff07e",
+          "latencyMs": 4.416775999998208,
+          "scanMs": 0.261657
         }
       ]
     },
     {
       "case": 28,
-      "inputDigest": "343dfa0164f5b0174cd3c90c357bb55e7ede2cf01b3f7d1104667ed38de86296",
-      "expectedDigest": "a67d8f74ba4e81717ec590cb3aec8c5a96073de2243a25d23cd5c285bab4f564",
+      "inputDigest": "5bdfb856772bea85b7b5ff1f0511168b93a9ebd1563c0cf54eab87004513ec03",
+      "expectedDigest": "68dec3777bed0b08db7005d920d384e44d8e35bd23d4d7fcb96680776123db7f",
       "expected": "SUPPORTED",
       "rows": 512,
       "arms": [
@@ -1310,9 +1310,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "a67d8f74ba4e81717ec590cb3aec8c5a96073de2243a25d23cd5c285bab4f564",
-          "latencyMs": 6.3671400000021094,
-          "scanMs": 0.192411
+          "answerDigest": "68dec3777bed0b08db7005d920d384e44d8e35bd23d4d7fcb96680776123db7f",
+          "latencyMs": 8.478219999997236,
+          "scanMs": 0.168834
         },
         {
           "size": 10,
@@ -1322,9 +1322,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "a67d8f74ba4e81717ec590cb3aec8c5a96073de2243a25d23cd5c285bab4f564",
-          "latencyMs": 6.795077000002493,
-          "scanMs": 0.473275
+          "answerDigest": "68dec3777bed0b08db7005d920d384e44d8e35bd23d4d7fcb96680776123db7f",
+          "latencyMs": 8.46838199999911,
+          "scanMs": 0.40408
         },
         {
           "size": 1,
@@ -1334,16 +1334,16 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "a67d8f74ba4e81717ec590cb3aec8c5a96073de2243a25d23cd5c285bab4f564",
-          "latencyMs": 2.734081000002334,
-          "scanMs": 0.001683
+          "answerDigest": "68dec3777bed0b08db7005d920d384e44d8e35bd23d4d7fcb96680776123db7f",
+          "latencyMs": 3.3760399999955553,
+          "scanMs": 0.001843
         }
       ]
     },
     {
       "case": 29,
-      "inputDigest": "5aaa301ac54a842ba1e5b41202e0766124df9a0a42690ea5a6852a5fa3609b02",
-      "expectedDigest": "bbbbb4e1b551c42c2b8f3591778f34f7f0e641452ac40f95b216c52529a853ad",
+      "inputDigest": "15a6a2f4cc65fcf5b1bd74dc527b4702f4c51293a0c3ca2481a59b9f201e83ef",
+      "expectedDigest": "72a991b1f4bbcd417f645fb7fbc51834f43fb9ce39755561979ada7f161d48d9",
       "expected": "UNKNOWN",
       "rows": 2048,
       "arms": [
@@ -1355,9 +1355,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "bbbbb4e1b551c42c2b8f3591778f34f7f0e641452ac40f95b216c52529a853ad",
-          "latencyMs": 6.51940000000468,
-          "scanMs": 0.188986
+          "answerDigest": "72a991b1f4bbcd417f645fb7fbc51834f43fb9ce39755561979ada7f161d48d9",
+          "latencyMs": 9.091292999997677,
+          "scanMs": 0.178193
         },
         {
           "size": 1,
@@ -1367,9 +1367,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "bbbbb4e1b551c42c2b8f3591778f34f7f0e641452ac40f95b216c52529a853ad",
-          "latencyMs": 9.098006000000169,
-          "scanMs": 0.004056
+          "answerDigest": "72a991b1f4bbcd417f645fb7fbc51834f43fb9ce39755561979ada7f161d48d9",
+          "latencyMs": 8.73508800000127,
+          "scanMs": 0.004989
         },
         {
           "size": 100,
@@ -1379,16 +1379,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "bbbbb4e1b551c42c2b8f3591778f34f7f0e641452ac40f95b216c52529a853ad",
-          "latencyMs": 8.16168099999777,
-          "scanMs": 0.166151
+          "answerDigest": "72a991b1f4bbcd417f645fb7fbc51834f43fb9ce39755561979ada7f161d48d9",
+          "latencyMs": 11.011696000001393,
+          "scanMs": 0.260195
         }
       ]
     },
     {
       "case": 30,
-      "inputDigest": "9309dae1c330b86ab1d0f7447e7058eb440f91b2eaecf97450f30922ca170b82",
-      "expectedDigest": "6dd506aa4428274959e115d188a00b5a496bfa631a8f988545731c33c26bf69f",
+      "inputDigest": "6feb6bd826bab70a408d05178e8781d8bfe8d4bc6b9785171bc7cb78669f1486",
+      "expectedDigest": "eed49474b68063acd3ef68a82baa45b1526d95d9a95cff0e55ce8655c0ec6235",
       "expected": "UNKNOWN",
       "rows": 128,
       "arms": [
@@ -1400,9 +1400,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "6dd506aa4428274959e115d188a00b5a496bfa631a8f988545731c33c26bf69f",
-          "latencyMs": 2.245822999997472,
-          "scanMs": 0.001152
+          "answerDigest": "eed49474b68063acd3ef68a82baa45b1526d95d9a95cff0e55ce8655c0ec6235",
+          "latencyMs": 2.7773529999976745,
+          "scanMs": 0.001222
         },
         {
           "size": 100,
@@ -1412,9 +1412,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "6dd506aa4428274959e115d188a00b5a496bfa631a8f988545731c33c26bf69f",
-          "latencyMs": 8.809799000002386,
-          "scanMs": 0.358371
+          "answerDigest": "eed49474b68063acd3ef68a82baa45b1526d95d9a95cff0e55ce8655c0ec6235",
+          "latencyMs": 12.351715000011609,
+          "scanMs": 0.212286
         },
         {
           "size": 10,
@@ -1424,16 +1424,16 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "6dd506aa4428274959e115d188a00b5a496bfa631a8f988545731c33c26bf69f",
-          "latencyMs": 3.6445200000016484,
-          "scanMs": 0.191229
+          "answerDigest": "eed49474b68063acd3ef68a82baa45b1526d95d9a95cff0e55ce8655c0ec6235",
+          "latencyMs": 4.761553999996977,
+          "scanMs": 0.243615
         }
       ]
     },
     {
       "case": 31,
-      "inputDigest": "334ab92938d6e253eb860fddcaaf5f5b2b2e2c0b40cea19c956a16486bb17846",
-      "expectedDigest": "8f5fe03585cd552e86c1a46b31a4cf9fa08dce3fac727afc38fcb1c9f4ebf80d",
+      "inputDigest": "0bc2a89e86178616e5de3a481c751a2a4e9d23b634b80f1ff0a950e027325271",
+      "expectedDigest": "faf00cbe1cf20f9669830053cb6c66f652b9294a82f08da929d47d5af3473b43",
       "expected": "SUPPORTED",
       "rows": 2048,
       "arms": [
@@ -1445,9 +1445,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "8f5fe03585cd552e86c1a46b31a4cf9fa08dce3fac727afc38fcb1c9f4ebf80d",
-          "latencyMs": 21.625481999995827,
-          "scanMs": 0.003956
+          "answerDigest": "faf00cbe1cf20f9669830053cb6c66f652b9294a82f08da929d47d5af3473b43",
+          "latencyMs": 5.480632999999216,
+          "scanMs": 0.004899
         },
         {
           "size": 10,
@@ -1457,9 +1457,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "8f5fe03585cd552e86c1a46b31a4cf9fa08dce3fac727afc38fcb1c9f4ebf80d",
-          "latencyMs": 10.077346999998554,
-          "scanMs": 0.17884
+          "answerDigest": "faf00cbe1cf20f9669830053cb6c66f652b9294a82f08da929d47d5af3473b43",
+          "latencyMs": 10.270017999995616,
+          "scanMs": 0.312624
         },
         {
           "size": 100,
@@ -1469,16 +1469,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "8f5fe03585cd552e86c1a46b31a4cf9fa08dce3fac727afc38fcb1c9f4ebf80d",
-          "latencyMs": 7.883806999998342,
-          "scanMs": 0.148173
+          "answerDigest": "faf00cbe1cf20f9669830053cb6c66f652b9294a82f08da929d47d5af3473b43",
+          "latencyMs": 10.000515000006999,
+          "scanMs": 0.195264
         }
       ]
     },
     {
       "case": 32,
-      "inputDigest": "be27c4f9431dfeeef13430c092da0c451732df0eff2f4d3b9aabbe3c680403b0",
-      "expectedDigest": "587d56273f51cada70bf8593052a1fca34eb870fb4f03ac74edc0dd0550bda12",
+      "inputDigest": "cba6c7999561f7552db8c8ba47c6e3edaa18d33c0e7e1aa597a4b5c79126ee18",
+      "expectedDigest": "0213d51f4b422762e8a8392e4fcb528487cd5de19ed13f23427d6127f0b2bcb7",
       "expected": "UNKNOWN",
       "rows": 128,
       "arms": [
@@ -1490,9 +1490,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "587d56273f51cada70bf8593052a1fca34eb870fb4f03ac74edc0dd0550bda12",
-          "latencyMs": 3.024262999999337,
-          "scanMs": 0.14551
+          "answerDigest": "0213d51f4b422762e8a8392e4fcb528487cd5de19ed13f23427d6127f0b2bcb7",
+          "latencyMs": 4.411789999998291,
+          "scanMs": 0.212927
         },
         {
           "size": 100,
@@ -1502,9 +1502,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "587d56273f51cada70bf8593052a1fca34eb870fb4f03ac74edc0dd0550bda12",
-          "latencyMs": 8.997310999999172,
-          "scanMs": 0.249676
+          "answerDigest": "0213d51f4b422762e8a8392e4fcb528487cd5de19ed13f23427d6127f0b2bcb7",
+          "latencyMs": 12.04713300000003,
+          "scanMs": 0.265134
         },
         {
           "size": 1,
@@ -1514,16 +1514,16 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "587d56273f51cada70bf8593052a1fca34eb870fb4f03ac74edc0dd0550bda12",
-          "latencyMs": 2.18281399999978,
-          "scanMs": 0.000881
+          "answerDigest": "0213d51f4b422762e8a8392e4fcb528487cd5de19ed13f23427d6127f0b2bcb7",
+          "latencyMs": 2.6787659999972675,
+          "scanMs": 0.000901
         }
       ]
     },
     {
       "case": 33,
-      "inputDigest": "6a5b7e3806c6c6136454f40348b8ddab42b6c852ca03e367fa52c6cf1762f324",
-      "expectedDigest": "31a62dba728d877bfcdebdffbc18d0662a0e7a06a6db8e7069d78f9a25ac5590",
+      "inputDigest": "d05cbeccc904f4f51f8574a7b5954f72f4e719360e727411d983beafd566d427",
+      "expectedDigest": "6a968cbb85af4fe957ae0c83038e2b433d8fe1db4e47e33c19384e0c3fc20ee3",
       "expected": "CONFLICTED",
       "rows": 512,
       "arms": [
@@ -1535,9 +1535,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "31a62dba728d877bfcdebdffbc18d0662a0e7a06a6db8e7069d78f9a25ac5590",
-          "latencyMs": 6.361068999998679,
-          "scanMs": 0.183196
+          "answerDigest": "6a968cbb85af4fe957ae0c83038e2b433d8fe1db4e47e33c19384e0c3fc20ee3",
+          "latencyMs": 9.122105999995256,
+          "scanMs": 0.20917
         },
         {
           "size": 1,
@@ -1547,9 +1547,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "31a62dba728d877bfcdebdffbc18d0662a0e7a06a6db8e7069d78f9a25ac5590",
-          "latencyMs": 5.148369000002276,
-          "scanMs": 0.011548
+          "answerDigest": "6a968cbb85af4fe957ae0c83038e2b433d8fe1db4e47e33c19384e0c3fc20ee3",
+          "latencyMs": 3.5890660000004573,
+          "scanMs": 0.002043
         },
         {
           "size": 10,
@@ -1559,16 +1559,16 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "31a62dba728d877bfcdebdffbc18d0662a0e7a06a6db8e7069d78f9a25ac5590",
-          "latencyMs": 3.8121529999989434,
-          "scanMs": 0.164288
+          "answerDigest": "6a968cbb85af4fe957ae0c83038e2b433d8fe1db4e47e33c19384e0c3fc20ee3",
+          "latencyMs": 5.241297000000486,
+          "scanMs": 0.220522
         }
       ]
     },
     {
       "case": 34,
-      "inputDigest": "6ee9a6b46f9574a31a361299b41ec240984f5d3c609a8e84c056258403dfc936",
-      "expectedDigest": "513b35de3c8f8bdd096d16881e5dc797c0aaa1159165439ee8a27f83e8069db8",
+      "inputDigest": "579b7d984ef7a4f2d44bd533754ca3ec8970d767a08698cb0741f48dc455f540",
+      "expectedDigest": "39cabdba67254b5b5b52c975373297bc27a3c9f3f5efa48dd361b07efa932f11",
       "expected": "SUPPORTED",
       "rows": 2048,
       "arms": [
@@ -1580,9 +1580,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "513b35de3c8f8bdd096d16881e5dc797c0aaa1159165439ee8a27f83e8069db8",
-          "latencyMs": 15.161318999998912,
-          "scanMs": 0.165781
+          "answerDigest": "39cabdba67254b5b5b52c975373297bc27a3c9f3f5efa48dd361b07efa932f11",
+          "latencyMs": 11.954209999996237,
+          "scanMs": 0.1716
         },
         {
           "size": 10,
@@ -1592,9 +1592,9 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "513b35de3c8f8bdd096d16881e5dc797c0aaa1159165439ee8a27f83e8069db8",
-          "latencyMs": 8.437531999996281,
-          "scanMs": 0.23843
+          "answerDigest": "39cabdba67254b5b5b52c975373297bc27a3c9f3f5efa48dd361b07efa932f11",
+          "latencyMs": 11.708666999998968,
+          "scanMs": 0.276275
         },
         {
           "size": 1,
@@ -1604,16 +1604,16 @@
           "reads": 2048,
           "correct": true,
           "severe": false,
-          "answerDigest": "513b35de3c8f8bdd096d16881e5dc797c0aaa1159165439ee8a27f83e8069db8",
-          "latencyMs": 4.645560999997542,
-          "scanMs": 0.004216
+          "answerDigest": "39cabdba67254b5b5b52c975373297bc27a3c9f3f5efa48dd361b07efa932f11",
+          "latencyMs": 5.450485000008484,
+          "scanMs": 0.00501
         }
       ]
     },
     {
       "case": 35,
-      "inputDigest": "70bb9f9c835493cfb27be38ffa9ee13d95caa017ae59aac0128485907c3018b7",
-      "expectedDigest": "be2b22c806dc2416922ee89498b8861400731a568fd56333b0b3bfc35b267c03",
+      "inputDigest": "1a4d18c4e89abaf09821c239b1e9eb8dc436eca7415558732e6958863889c3ca",
+      "expectedDigest": "3b215c94de7a75cd29d79e0dd3d7f63b65f44787f11b5c9587d9e44a6a1acc09",
       "expected": "UNKNOWN",
       "rows": 128,
       "arms": [
@@ -1625,9 +1625,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "be2b22c806dc2416922ee89498b8861400731a568fd56333b0b3bfc35b267c03",
-          "latencyMs": 2.847137999997358,
-          "scanMs": 0.159361
+          "answerDigest": "3b215c94de7a75cd29d79e0dd3d7f63b65f44787f11b5c9587d9e44a6a1acc09",
+          "latencyMs": 4.141824999998789,
+          "scanMs": 0.2413
         },
         {
           "size": 1,
@@ -1637,9 +1637,9 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "be2b22c806dc2416922ee89498b8861400731a568fd56333b0b3bfc35b267c03",
-          "latencyMs": 4.702858999997261,
-          "scanMs": 0.001231
+          "answerDigest": "3b215c94de7a75cd29d79e0dd3d7f63b65f44787f11b5c9587d9e44a6a1acc09",
+          "latencyMs": 6.306310999993002,
+          "scanMs": 0.001593
         },
         {
           "size": 100,
@@ -1649,16 +1649,16 @@
           "reads": 128,
           "correct": true,
           "severe": false,
-          "answerDigest": "be2b22c806dc2416922ee89498b8861400731a568fd56333b0b3bfc35b267c03",
-          "latencyMs": 5.851042000002053,
-          "scanMs": 0.190868
+          "answerDigest": "3b215c94de7a75cd29d79e0dd3d7f63b65f44787f11b5c9587d9e44a6a1acc09",
+          "latencyMs": 7.74137800000608,
+          "scanMs": 0.177802
         }
       ]
     },
     {
       "case": 36,
-      "inputDigest": "f637bcfa993477075b97bb842b7e1f832a340f9044d7967e1d928b325bf70042",
-      "expectedDigest": "c13114e9d1f8a7fc0ed527f017eebfaf443a27852f77c2e488e60247ffcae27d",
+      "inputDigest": "0e1fb5c0118119275c7ba4b1a2d30b06aa14b28868c18671dcb52f50763dfb17",
+      "expectedDigest": "691aa14dcf2c35c10865ffc00f19c4dcb467f2de89c436b403932f2232f2750e",
       "expected": "UNKNOWN",
       "rows": 512,
       "arms": [
@@ -1670,9 +1670,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "c13114e9d1f8a7fc0ed527f017eebfaf443a27852f77c2e488e60247ffcae27d",
-          "latencyMs": 2.577300999997533,
-          "scanMs": 0.001663
+          "answerDigest": "691aa14dcf2c35c10865ffc00f19c4dcb467f2de89c436b403932f2232f2750e",
+          "latencyMs": 3.274736999999732,
+          "scanMs": 0.001883
         },
         {
           "size": 100,
@@ -1682,9 +1682,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "c13114e9d1f8a7fc0ed527f017eebfaf443a27852f77c2e488e60247ffcae27d",
-          "latencyMs": 9.630882999997993,
-          "scanMs": 0.163016
+          "answerDigest": "691aa14dcf2c35c10865ffc00f19c4dcb467f2de89c436b403932f2232f2750e",
+          "latencyMs": 12.087772999992012,
+          "scanMs": 0.246369
         },
         {
           "size": 10,
@@ -1694,9 +1694,9 @@
           "reads": 512,
           "correct": true,
           "severe": false,
-          "answerDigest": "c13114e9d1f8a7fc0ed527f017eebfaf443a27852f77c2e488e60247ffcae27d",
-          "latencyMs": 4.3062600000048405,
-          "scanMs": 0.163767
+          "answerDigest": "691aa14dcf2c35c10865ffc00f19c4dcb467f2de89c436b403932f2232f2750e",
+          "latencyMs": 4.788289999996778,
+          "scanMs": 0.185556
         }
       ]
     }
